@@ -1,66 +1,107 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Tasks for Today – Laravel Task Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**IT0049 – TSA4 Final Project**
 
-## About Laravel
+A Laravel-based Task Management System featuring full CRUD functionality, user authentication, task archiving, and email notifications.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Project Overview
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Tasks for Today is a web-based task management application developed using Laravel. It allows users to manage their daily tasks through an organized interface while providing authentication and email notification features.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Features
 
-## Learning Laravel
+- **Task Management (CRUD):** Create, view, edit, and delete tasks.
+- **User Authentication:** Secure login and registration using Laravel Breeze.
+- **Task Status:** Track tasks as pending or completed.
+- **Task Archiving:** Archive tasks using the `is_archived` field.
+- **Email Notifications:** Send an email notification when a task is marked as completed.
+- **Developer Profile:** Display developer information.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Technologies Used
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- PHP
+- Laravel 12
+- MySQL
+- Laravel Breeze
+- HTML and CSS
+- JavaScript
+- Tailwind CSS
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Installation and Setup
 
-## Laravel Sponsors
+1. Clone this repository:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+   ```bash
+   git clone https://github.com/winfred001300/TSA4-Laravel-Full-CRUD-Auth-Email.git
+   ```
 
-### Premium Partners
+2. Navigate to the project directory:
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+   ```bash
+   cd TSA4-Laravel-Full-CRUD-Auth-Email
+   ```
 
-## Contributing
+3. Install PHP dependencies:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+   ```bash
+   composer install
+   ```
 
-## Code of Conduct
+4. Install frontend dependencies:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+   ```bash
+   npm install
+   ```
 
-## Security Vulnerabilities
+5. Create your environment file:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+   ```bash
+   cp .env.example .env
+   ```
+
+   On Windows PowerShell, you can use:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+6. Generate the application key:
+
+   ```bash
+   php artisan key:generate
+   ```
+
+7. Configure your database and mail settings in `.env`.
+
+8. Run database migrations:
+
+   ```bash
+   php artisan migrate --seed
+   ```
+
+9. Build frontend assets:
+
+   ```bash
+   npm run build
+   ```
+
+10. Start the Laravel development server:
+
+    ```bash
+    php artisan serve
+    ```
+
+## Email Configuration
+
+Configure the mail settings in your `.env` file according to your chosen mail service. Never upload your actual `.env` file or email credentials to GitHub.
+
+## Project Information
+
+- **Course:** IT0049
+- **Activity:** TSA4 Final Project
+- **Framework:** Laravel 12
+- **Repository:** [TSA4-Laravel-Full-CRUD-Auth-Email](https://github.com/winfred001300/TSA4-Laravel-Full-CRUD-Auth-Email)
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+This project was developed for academic purposes.
