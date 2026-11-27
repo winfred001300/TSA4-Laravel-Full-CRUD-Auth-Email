@@ -1,0 +1,40 @@
+# PHPUnit
+/.phpunit.cache
+.phpunit.result.cache
+
+# Dependencies
+/vendor
+/node_modules
+
+# Laravel build files
+/public/build
+/public/hot
+/public/storage
+
+# Laravel storage and logs
+/storage/*.key
+/storage/pail
+/storage/logs/*.log
+
+# Environment and sensitive configuration
+.env
+.env.*
+!.env.example
+!.env.testing.example
+/auth.json
+
+# Local development files
+.phpactor.json
+Homestead.json
+Homestead.yaml
+
+# Package manager logs
+npm-debug.log
+yarn-error.log
+
+# IDE and editor settings
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
